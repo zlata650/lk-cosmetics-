@@ -7,7 +7,7 @@ import ProductImage from './ProductImage'
 const PRODUCT = {
   id: 'lk-adaptive-system',
   name: 'LK-cosmetics Adaptive System',
-  price: 59,
+  price: 159,
 }
 
 export default function Hero() {
@@ -40,7 +40,7 @@ export default function Hero() {
             </div>
             <div className="mb-12">
               <p className="text-lg font-light text-dark-gray tracking-wide">
-                59 €
+                159 €
               </p>
               <p className="text-xs text-medium-gray mt-1 tracking-wide uppercase">
                 полный набор

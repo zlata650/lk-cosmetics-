@@ -8,6 +8,7 @@ Minimaliste et premium landing page pour LK-cosmetics Adaptive System, inspiré 
 - TypeScript
 - Tailwind CSS
 - React Context API (gestion du panier)
+- Playwright (tests E2E)
 
 ## Installation
 
@@ -29,6 +30,31 @@ Ouvrez [http://localhost:3004](http://localhost:3004) dans votre navigateur.
 npm run build
 npm start
 ```
+
+## Tests E2E
+
+Le projet utilise Playwright pour les tests end-to-end.
+
+### Exécuter les tests
+
+```bash
+# Tous les tests
+npm run test:e2e
+
+# Interface utilisateur interactive
+npm run test:e2e:ui
+
+# Tests en mode visible (headed)
+npm run test:e2e:headed
+
+# Mode debug
+npm run test:e2e:debug
+
+# Voir le rapport HTML
+npm run test:e2e:report
+```
+
+Voir [e2e/README.md](./e2e/README.md) pour plus de détails.
 
 ## Déploiement sur Netlify
 
