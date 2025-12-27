@@ -38,3 +38,6 @@ echo "L'image sera automatiquement détectée et utilisée sur le site."
 
 
 
+
+
+

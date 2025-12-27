@@ -30,6 +30,48 @@ npm run build
 npm start
 ```
 
+## Déploiement sur Netlify
+
+### Prérequis
+- Un compte GitHub
+- Un compte Netlify
+
+### Étapes de déploiement
+
+1. **Créer un dépôt GitHub**
+   ```bash
+   # Ajouter tous les fichiers
+   git add .
+   git commit -m "Initial commit - LK Cosmetics landing page"
+   
+   # Créer un nouveau dépôt sur GitHub, puis :
+   git remote add origin https://github.com/VOTRE_USERNAME/LK-cosmetics.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+2. **Connecter à Netlify**
+   - Allez sur [netlify.com](https://www.netlify.com)
+   - Cliquez sur "Add new site" > "Import an existing project"
+   - Connectez votre compte GitHub
+   - Sélectionnez le dépôt `LK-cosmetics`
+   - Netlify détectera automatiquement les paramètres :
+     - **Build command**: `npm run build`
+     - **Publish directory**: `.next`
+   - Cliquez sur "Deploy site"
+
+3. **Configuration automatique**
+   - Le fichier `netlify.toml` configure automatiquement :
+     - Le plugin Next.js pour Netlify
+     - La version de Node.js (20)
+     - Les paramètres de build
+
+4. **Variables d'environnement** (si nécessaire)
+   - Dans Netlify : Site settings > Environment variables
+   - Ajoutez vos variables d'environnement si vous en avez
+
+Le site sera déployé automatiquement à chaque push sur la branche `main`.
+
 ## Structure du projet
 
 ```
